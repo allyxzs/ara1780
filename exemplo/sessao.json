@@ -1,0 +1,35 @@
+{
+  "available_min": 90,
+  "blocks": [
+    {
+      "label": "Warm-up",
+      "minutes": 12,
+      "intensity": 4,
+      "players": 18
+    },
+    {
+      "label": "Rondo",
+      "minutes": 15,
+      "intensity": 6,
+      "players": 18
+    },
+    {
+      "label": "Small-sided game",
+      "minutes": 24,
+      "intensity": 8,
+      "players": 16
+    },
+    {
+      "label": "Finishing",
+      "minutes": 18,
+      "intensity": 7,
+      "players": 18
+    },
+    {
+      "label": "Cool-down",
+      "minutes": 8,
+      "intensity": 4,
+      "players": 18
+    }
+  ]
+}
